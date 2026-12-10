@@ -1,4 +1,4 @@
-# Endurance
+# ENDURANCE
 
 **Team Endurance** — project repository.
 
